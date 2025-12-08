@@ -1,1 +1,40 @@
-<p>leccion3 works!</p>
+<div class="lesson-content">
+
+    <h2>Lección 3. Primeros pasos</h2>
+
+<section>
+    <h3>- Crear un nuevo proyecto</h3>
+    <p>Con la CLI previamente instalada, crea un nuevo proyecto en Angular con:</p>
+    <div class="terminal-box">
+        ng new HolaMundo-angular
+    </div>
+    <p>Crea una estructura con carpetas y los archivos vacios</p>
+</section>
+
+<section>
+    <h3>- Ejecutar el servidor de desarrollo</h3>
+    <p>Para arrancar el servidor y ver tu aplicación en el navegador:</p>
+    <div class="terminal-box">
+      cd HolaMundo-angular<br>
+      ng serve
+    </div>
+    <p>Luego abre <strong>http://localhost:4200</strong> en tu navegador.</p>
+    <p>también se puede poner:</p> 
+    <div class="terminal-box">
+        ng serve --open 
+    </div>    
+    <p>para que levante el servidor y abra directamnete la aplicación en el navegador</p>
+  </section>
+
+  <section>
+    <h3>- Se pueden crear componentes</h3>
+    <p>(generará toda la estrucutra de directorios para cada componenete que se cree, con su .html, su .css y demás)</p>
+    <div class="terminal-box">
+        ng generate component saludo
+    </div>
+    <p> y en el fichero saludo.html se pondría, por ejemplo, el texto: </p>
+     <div class="terminal-box">
+        <h2>"Hola Mundo con Angular" usando el componente Saludo</h2>
+    </div>
+  </section>
+</div>

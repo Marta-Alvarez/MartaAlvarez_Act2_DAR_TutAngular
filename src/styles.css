@@ -35,3 +35,36 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+   main {
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    box-sizing: inherit;
+    position: relative;
+  }
+
+  .terminal-box {
+    background-color: #a39fa9;   /* gris claro */
+    border: 1px solid #413e46;      /* borde suave */
+    border-radius: 6px;          /* esquinas redondeadas */
+    padding: 1rem;               /* espacio interno */
+    margin: 1rem 0;              /* separación con otros elementos */
+    font-family: monospace;      /* tipografía estilo terminal */
+    color: #413e46;                 /* texto oscuro */
+    white-space: pre-wrap;       /* respeta saltos de línea */
+    }
+
+    .lesson-content {
+    max-width: 700px;      /* mismo ancho que bloque principal */
+    width: 100%;        /*  centra horizontalmente */
+    padding: 2rem 1rem;         /* espacio alrededor */
+    }
+
+  .lesson-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    }

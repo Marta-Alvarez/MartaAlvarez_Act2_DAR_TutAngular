@@ -8,5 +8,5 @@ import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('tutorial de Angular');
+  protected readonly title = signal('Tutorial de Angular');
 }
