@@ -68,3 +68,15 @@
     justify-content: center;
     width: 100%;
     }
+
+  .scroll-top {     /*estilo del botón para subir pantalla */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    }

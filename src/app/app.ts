@@ -9,4 +9,12 @@ import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('Tutorial de Angular');
+
+  scrollToTop(): void {   /*botón para subir*/
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  }
+
 }
